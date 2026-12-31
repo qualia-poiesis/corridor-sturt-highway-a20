@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 184576,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-sturt-highway-a20\\dist\\corridor-sturt-highway-a20.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-sturt-highway-a20/dist/corridor-sturt-highway-a20.10d",
     "sha256": "14fe14dbad98552bbfe205df1bdaeda8fb2cd9dc60860acf7eaa6fb7ed39b513"
   },
   "textures": {
