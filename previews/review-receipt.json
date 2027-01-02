@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      252.0,
-      14.779999732971191,
-      252.0
+      257.0177307128906,
+      14.90149974822998,
+      257.0177307128906
     ],
     "bounds_min": [
-      -252.0,
-      0.0,
-      -252.0
+      -257.0177307128906,
+      -0.01589583232998848,
+      -257.0177307128906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1005.9884033203125,
+    "camera_distance": 1026.0147705078125,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      7.389999866485596,
+      7.4428019523620605,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1005.9884033203125,
+    "requested_camera_distance": 1026.0147705078125,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 10832,
-    "vertex_count": 5524,
+    "triangle_count": 54608,
+    "vertex_count": 27412,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 184576,
-    "path": "\\/?/<workspace>/poiesis/corridor-sturt-highway-a20/dist/corridor-sturt-highway-a20.10d",
-    "sha256": "14fe14dbad98552bbfe205df1bdaeda8fb2cd9dc60860acf7eaa6fb7ed39b513"
+    "bytes": 759680,
+    "path": "\\\\?\\C:\\github\\poiesis\\corridor-sturt-highway-a20\\dist\\corridor-sturt-highway-a20.10d",
+    "sha256": "455dd1eb809954f41a31123f695db66afc6a7051c5f81b321c57c79482933cca"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/corridor-sturt-highway-a20.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-sturt-highway-a20\\dist\\corridor-sturt-highway-a20.hmc",
+    "hmc_sha256": "84d31156937293886b2f7cb67ad102220155e2a5da82183442df0d78e540da7e",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 185894,
-      "camera_distance_applied": 1005.9884033203125,
-      "camera_distance_requested": 1005.9884033203125,
+      "bytes": 673805,
+      "camera_distance_applied": 1026.0147705078125,
+      "camera_distance_requested": 1026.0147705078125,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        7.389999866485596,
+        7.4428019523620605,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "aa3d1f7071d358eda03f76c94a5ed78da3bc9a9b9c689b9d975610a4032d62b2",
-      "width": 2048
+      "height": 768,
+      "sha256": "e8dee3805e1d1daa478b0655d7283535fcc1b3feaadc749ce6aed21bda42deab",
+      "width": 768
     },
     {
-      "bytes": 125563,
-      "camera_distance_applied": 1005.9884033203125,
-      "camera_distance_requested": 1005.9884033203125,
+      "bytes": 667387,
+      "camera_distance_applied": 1026.0147705078125,
+      "camera_distance_requested": 1026.0147705078125,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        7.389999866485596,
+        7.4428019523620605,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "1f88c3ba4433767d49e6913a999aafeb369be5ba74f1effbedf23270155f4fbc",
-      "width": 2048
+      "height": 768,
+      "sha256": "0e5ad43bbbfafa14242a3a94961d7059e665a59901e5f79136498f027b342aa6",
+      "width": 768
     },
     {
-      "bytes": 128455,
-      "camera_distance_applied": 1005.9884033203125,
-      "camera_distance_requested": 1005.9884033203125,
+      "bytes": 668235,
+      "camera_distance_applied": 1026.0147705078125,
+      "camera_distance_requested": 1026.0147705078125,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        7.389999866485596,
+        7.4428019523620605,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "072cb6a12608c36589da95089676df4686becfb9c455c56e7210755e7b800a59",
-      "width": 2048
+      "height": 768,
+      "sha256": "3dede18e2c04bc2cb351ec1f1ef39ef4880be9a6797343f5915cfa564df05a2c",
+      "width": 768
     }
   ]
 }
